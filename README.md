@@ -33,7 +33,7 @@ If you find this repository useful, the full book offers even deeper insights. P
 
 ## Filing Bugs
 
-We aim for accuracy, but issues can happen. If you spot errors in the book or code, please report them in the [Issues](https://github.com/mattharrison/effective_polars_book/issues) section. Include as much detail as possible, such as the chapter, page number, a clear description, and any relevant screenshots or code snippets.
+We aim for accuracy, but issues can happen. If you spot errors in the book or code, please report them in the [Issues](https://github.com/jorammutenge/deep-analysis-with-polars-book/issues) section. Include as much detail as possible, such as the chapter, page number, a clear description, and any relevant screenshots or code snippets.
 
 ## Contributing
 
