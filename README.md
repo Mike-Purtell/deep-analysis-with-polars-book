@@ -26,8 +26,11 @@ All code examples from the book are available here.
 
 If you have not already done so, you can purchase **Deep Analysis with Polars** from the following vendors:
 
-- Digital PDF/epub/kindle [Deep Analysis with Polars Digital](link)
-- Physical Version [Amazon](link)
+- Digital Version
+  - [Amazon Kindle](https://www.amazon.com/Deep-Analysis-Polars-Transforming-Visualizing-ebook/dp/B0GWW17QQM/)
+  - [Leanpub eBook or PDF](https://leanpub.com/deep-analysis-with-polars)
+- Physical Version
+  - [Amazon Paperback](link)
 
 If you find this repository useful, the full book offers even deeper insights. Purchasing it supports the author and helps maintain and improve this repository.
 
