@@ -22,6 +22,10 @@ This book brings together years of experience from the author, Joram Mutenge, a 
 
 All code examples from the book are available here.
 
+## Datasets
+
+To get all the datasets used in this book, download the [data zip file](https://drive.google.com/file/d/1ETxGtLYz7kVgBwbk2JaXKelOvnQr-BOf/view?usp=drive_link) and unzip it. Make sure you place the data folder in the same folder that contains `book-code.ipynb`.
+
 ## Purchase the Book
 
 If you have not already done so, you can purchase **Deep Analysis with Polars** from the following vendors:
