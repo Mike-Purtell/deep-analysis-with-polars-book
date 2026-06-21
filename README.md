@@ -7,10 +7,11 @@ Welcome to the official GitHub repository for **Deep Analysis with Polars**. You
 ## Table of Contents
 
 1. [About the Book](#about-the-book)
-2. [How to Use This Repository](#how-to-use-this-repository)
-3. [Purchase the Book](#purchase-the-book)
-4. [Filing Bugs](#filing-bugs)
-5. [Contributing](#contributing)
+1. [How to Use This Repository](#how-to-use-this-repository)
+1. [Datasets](#datasets)
+1. [Purchase the Book](#purchase-the-book)
+1. [Filing Bugs](#filing-bugs)
+1. [Contributing](#contributing)
 
 ## About the Book
 
